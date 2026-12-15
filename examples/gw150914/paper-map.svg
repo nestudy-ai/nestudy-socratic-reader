@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1731" viewBox="0 0 1080 1731" role="img" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>两座探测器听到的是同一次并合吗？</title>
+<rect width="100%" height="100%" fill="#0b1b20"/>
+<text x="72" y="84" font-size="24" fill="#95f0ce" font-weight="700" text-anchor="start">NESTUDY    /    PAPER MAP</text>
+<text x="1008" y="84" font-size="24" fill="#b5c7c8" font-weight="400" text-anchor="end">01 — 04</text>
+<text x="72" y="175" font-size="56" fill="#f6faf5" font-weight="700" text-anchor="start">两座探测器听到的是同一次并合</text>
+<text x="72" y="247" font-size="56" fill="#f6faf5" font-weight="700" text-anchor="start">吗？</text>
+<rect x="70" y="319" width="940" height="271" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="381" font-size="26" fill="#95f0ce" font-weight="700" text-anchor="start">01</text>
+<text x="180" y="383" font-size="34" fill="#95f0ce" font-weight="700" text-anchor="start">问题</text>
+<circle cx="120" cy="434" r="5" fill="#95f0ce"/>
+<text x="148" y="444" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">两地短暂的波动，怎样与双黑洞并合的预言和偶然噪声作比</text>
+<text x="148" y="492" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">较？</text>
+<text x="148" y="534" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 1 页</text>
+<rect x="70" y="614" width="940" height="271" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="676" font-size="26" fill="#aacfff" font-weight="700" text-anchor="start">02</text>
+<text x="180" y="678" font-size="34" fill="#aacfff" font-weight="700" text-anchor="start">方法</text>
+<circle cx="120" cy="729" r="5" fill="#aacfff"/>
+<text x="148" y="739" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">对齐两站记录，把信号与理论波形比对，再用错开时间的记</text>
+<text x="148" y="787" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">录估计噪声碰巧重合的背景。</text>
+<text x="148" y="829" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 2、5 页</text>
+<rect x="70" y="909" width="940" height="271" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="971" font-size="26" fill="#ffd38a" font-weight="700" text-anchor="start">03</text>
+<text x="180" y="973" font-size="34" fill="#ffd38a" font-weight="700" text-anchor="start">结论</text>
+<circle cx="120" cy="1024" r="5" fill="#ffd38a"/>
+<text x="148" y="1034" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">事件与双黑洞并合波形相符。匹配滤波信噪比为 24，论文</text>
+<text x="148" y="1082" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">摘要报告显著性超过 5.1σ。</text>
+<text x="148" y="1124" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 1 页</text>
+<rect x="70" y="1204" width="940" height="419" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="1266" font-size="26" fill="#d1bcff" font-weight="700" text-anchor="start">04</text>
+<text x="180" y="1268" font-size="34" fill="#d1bcff" font-weight="700" text-anchor="start">卡点</text>
+<circle cx="120" cy="1319" r="5" fill="#d1bcff"/>
+<text x="148" y="1329" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">哪一站先接收到信号？</text>
+<text x="148" y="1371" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 2 页图 1</text>
+<circle cx="120" cy="1417" r="5" fill="#d1bcff"/>
+<text x="148" y="1427" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">为什么图中把另一站的曲线翻转了？</text>
+<text x="148" y="1469" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 2 页图 1</text>
+<circle cx="120" cy="1515" r="5" fill="#d1bcff"/>
+<text x="148" y="1525" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">只有两站时，能把来源精确定位到一个点吗？</text>
+<text x="148" y="1567" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 3 页</text>
+<text x="1008" y="1677" font-size="21" fill="#b5c7c8" font-weight="400" text-anchor="end">Made with Nestudy Socratic Reader</text>
+</svg>

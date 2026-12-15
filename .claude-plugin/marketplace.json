@@ -1,0 +1,12 @@
+{
+  "name": "nestudy-reader",
+  "description": "Guided paper reading with page-level evidence.",
+  "owner": {"name": "Nestudy"},
+  "plugins": [
+    {
+      "name": "nestudy-socratic-reader",
+      "description": "Read a paper through grounded questions and visual notes.",
+      "source": "./"
+    }
+  ]
+}

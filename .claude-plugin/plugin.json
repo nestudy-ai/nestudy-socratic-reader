@@ -1,0 +1,7 @@
+{
+  "name": "nestudy-socratic-reader",
+  "version": "0.1.0",
+  "description": "Read a paper through grounded questions and visual notes.",
+  "author": {"name": "Nestudy"},
+  "license": "Apache-2.0"
+}

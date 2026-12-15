@@ -1,0 +1,9 @@
+.local/
+socratic-notes/
+*.pdf
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.pyc
+node_modules/

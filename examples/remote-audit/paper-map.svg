@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1659" viewBox="0 0 1080 1659" role="img" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<title>从卫星图能猜出谁进处理组吗？</title>
+<rect width="100%" height="100%" fill="#0b1b20"/>
+<text x="72" y="84" font-size="24" fill="#95f0ce" font-weight="700" text-anchor="start">NESTUDY    /    PAPER MAP</text>
+<text x="1008" y="84" font-size="24" fill="#b5c7c8" font-weight="400" text-anchor="end">01 — 04</text>
+<text x="72" y="175" font-size="56" fill="#f6faf5" font-weight="700" text-anchor="start">从卫星图能猜出谁进处理组吗？</text>
+<rect x="70" y="247" width="940" height="271" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="309" font-size="26" fill="#95f0ce" font-weight="700" text-anchor="start">01</text>
+<text x="180" y="311" font-size="34" fill="#95f0ce" font-weight="700" text-anchor="start">问题</text>
+<circle cx="120" cy="362" r="5" fill="#95f0ce"/>
+<text x="148" y="372" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">给定已入组的地点，仅凭干预前的卫星图，能否比按试验设</text>
+<text x="148" y="420" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">计随机分配时更容易猜出谁被分到处理组？</text>
+<text x="148" y="462" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 1 页</text>
+<rect x="70" y="542" width="940" height="271" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="604" font-size="26" fill="#aacfff" font-weight="700" text-anchor="start">02</text>
+<text x="180" y="606" font-size="34" fill="#aacfff" font-weight="700" text-anchor="start">方法</text>
+<circle cx="120" cy="657" r="5" fill="#aacfff"/>
+<text x="148" y="667" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">留出部分地点看预测效果。按原方案反复重新分配标签，逐</text>
+<text x="148" y="715" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">次重训，比较真实分配和模拟分配的统计量。</text>
+<text x="148" y="757" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 5、7 页</text>
+<rect x="70" y="837" width="940" height="271" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="899" font-size="26" fill="#ffd38a" font-weight="700" text-anchor="start">03</text>
+<text x="180" y="901" font-size="34" fill="#ffd38a" font-weight="700" text-anchor="start">结论</text>
+<circle cx="120" cy="952" r="5" fill="#ffd38a"/>
+<text x="148" y="962" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">乌干达案例未见显著异常，孟加拉国案例的交叉拟合检验得</text>
+<text x="148" y="1010" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">到 p = 0.0050。异常值得调查，无法单凭它断定原因。</text>
+<text x="148" y="1052" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 11、13、15 页</text>
+<rect x="70" y="1132" width="940" height="419" rx="30" fill="#172c32" stroke="#345057"/>
+<text x="104" y="1194" font-size="26" fill="#d1bcff" font-weight="700" text-anchor="start">04</text>
+<text x="180" y="1196" font-size="34" fill="#d1bcff" font-weight="700" text-anchor="start">卡点</text>
+<circle cx="120" cy="1247" r="5" fill="#d1bcff"/>
+<text x="148" y="1257" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">为什么影像必须早于干预？</text>
+<text x="148" y="1299" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 1 页</text>
+<circle cx="120" cy="1345" r="5" fill="#d1bcff"/>
+<text x="148" y="1355" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">重新分配时，为什么还要保留分区和名额？</text>
+<text x="148" y="1397" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 7 页</text>
+<circle cx="120" cy="1443" r="5" fill="#d1bcff"/>
+<text x="148" y="1453" font-size="30" fill="#f2f6f6" font-weight="400" text-anchor="start">检验没有发现异常，是否就能证明随机化完美？</text>
+<text x="148" y="1495" font-size="23" fill="#b5c7c8" font-weight="400" text-anchor="start">PDF 第 15 页</text>
+<text x="1008" y="1605" font-size="21" fill="#b5c7c8" font-weight="400" text-anchor="end">Made with Nestudy Socratic Reader</text>
+</svg>
