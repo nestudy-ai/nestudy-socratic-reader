@@ -24,10 +24,10 @@ These previews show actual generated Markdown with simulated reader turns.
 
 ## Three steps
 
-1. Use [local Claude Code installation](docs/install-claude-code.md) or [Codex setup](docs/install-other-agents.md). After publication, replace `<github-user>` in this shell template with the publisher's account.
+1. Install in Claude Code with one line (or use [local installation](docs/install-claude-code.md) or [Codex setup](docs/install-other-agents.md)):
 
    ```sh
-   claude plugin marketplace add <github-user>/nestudy-socratic-reader && claude plugin install nestudy-socratic-reader@nestudy-reader
+   claude plugin marketplace add nestudy-ai/nestudy-socratic-reader && claude plugin install nestudy-socratic-reader@nestudy-reader
    ```
 
 2. Open your assistant in a writable directory. Supply a local paper PDF or arXiv ID such as `2401.04088v1`.

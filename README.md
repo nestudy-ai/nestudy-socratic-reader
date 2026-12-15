@@ -24,10 +24,10 @@
 
 ## 三步上手
 
-1. 在支持插件的 Claude Code 中安装。下行是公开后使用的模板，把 `<github-user>` 换成发布账号再运行。现在可用[本地安装](docs/install-claude-code.md)或[复制到 Codex](docs/install-other-agents.md)。
+1. 在支持插件的 Claude Code 中一行安装（也可以[本地安装](docs/install-claude-code.md)，或[复制到 Codex](docs/install-other-agents.md)）：
 
    ```sh
-   claude plugin marketplace add <github-user>/nestudy-socratic-reader && claude plugin install nestudy-socratic-reader@nestudy-reader
+   claude plugin marketplace add nestudy-ai/nestudy-socratic-reader && claude plugin install nestudy-socratic-reader@nestudy-reader
    ```
 
 2. 在可写的阅读目录打开助手，提供本地论文 PDF 或 arXiv 编号，例如 `2401.04088v1`。
